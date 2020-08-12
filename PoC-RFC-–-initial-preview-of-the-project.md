@@ -14,7 +14,7 @@ Sample Drawer allows you to browse and play audio files directly from the filesy
 
 There could be ways to batch processing of the samples for future use – like converting file formats, normalization, etc. Some metadata could be extracted/computed from the actual audio.
 
-![screenshot](https://raw.githubusercontent.com/wiki/Jajcus/sampledrawer/images/sampledrawer-screenshot_2020-08-12_14-09-44.png)
+![screenshot](images/sampledrawer-screenshot_2020-08-12_14-09-44.png)
 
 The main window is split into six parts:
 * Media player – for playback of the currently selected item
