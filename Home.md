@@ -1,1 +1,1 @@
-Welcome to the sampledrawer wiki!
+ [[Initial preview of the Sample Drawer]]
