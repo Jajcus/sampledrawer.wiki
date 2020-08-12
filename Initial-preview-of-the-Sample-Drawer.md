@@ -109,6 +109,8 @@ My main question for you are:
   * What is your current workflow?
   * What kind of meta-data is important for you?
   * How do you find the file you need for a specific project?
+* Is there any specific file processing useful before importing files to a library
+* Is there any specific file processing useful before using samples in a project (before pasting them to a DAW)?
 * Are there any serious errors in my current idea?
 
 There lots of bugs and missing functionality I know about, but feel free to open GitHub issues with bug reports or feature requests. Keeping track of those won't hurt.
