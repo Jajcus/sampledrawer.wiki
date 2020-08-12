@@ -52,15 +52,54 @@ cd sampledrawer
 make
 ```
 
-Run it:
-```
-./sampledrawer
-```
 
 Installation should not be harder or any other modern Linux distribution. Python older than 3.8 and Qt older than 5.12 might not work, though.
 The code was written with cross-platform portability in mind but making it actually work on Windows or Mac will probably require some extra work.
 
-## Request for comments
+## Usage
+
+Sample Drawer can be started straight from the repository by running:
+
+```
+./sampledrawer
+```
+
+To check a file in your filesystem just find and select in the left area. A waveform will be displayed and 'play' button will start the playback. Unless the file type is not recognized.
+
+You can than drag and drop the file in other application, in the library (by putting it in the 'Library items' or 'Tags' boxes) or into the workplace area (middle bottom area).  When importing into the library there is a chance to attach own tags and later it will be possible to set other custom metadata there. Program tries guess the right name and tags for the samples from the file path (try importing a directory or multiple files).
+
+To quickly build the library from samples already on your disk, use the command-line interface, e.g.:
+
+```
+./sampledrawer --import /usr/share/sounds --tag system
+./sampledrawer --import /usr/share/gx_head --tag guitarix
+./sampledrawer --import /usr/share/hydrogen/data --tag hydrogen
+```
+
+Note: every sample in the library can have a single name, multiple tags and any amount of other metadata information (currently can only be set via command-line with the `--set` option). The names are not unique, but the samples are. One sample (specific file contents) cannot be imported twice into the library – so there are never exact duplicates there. The same sample can still be stored in a different file format or sample rate.
+
+Sample Drawer automatically extracts some metadata from the imported files (currently: file format, duration, peak level).
+
+All metadata can be searched. Just entering words in the search bar would invoke full text search on the names and metadata.
+
+Tags can be hierarchical (e.g.: '/drums', '/drums/snares', '/drums/cymbals', '/drums/cymbals/crash', or free-floating, e.g. 'shotgun'). Selecting tags in the 'Tags' widget limits items shown, as the search bar.
+
+Only 100 first matches will be shown. Add more keywords or select tags to refine the search.
+
+Some special queries are also possible:
+* '`+tag`': Requires given tag on the items (all the tags listed wit '+' are required)
+* '`?tag`': Includes given tag in the list (items matching any of the tags will be selected)
+* '`-tag`': Excludes given tag
+* 'key=value': Exact match for given metadata value
+
+Sample Drawer can be used to browse just a specific part of the file system with the `--root` option:
+```
+./sampledrawer --root /usr/share/sounds
+```
+
+Unwanted UI widgets can be hidden with F2-F7 keys (not permanently yet), to get just a simple directory browser.
+
+## Request for comments or other feedback
 
 At this moment I would like to know if what I do makes sense, if I should continue and which way should I go from here.
 
@@ -71,3 +110,5 @@ My main question for you are:
   * What kind of meta-data is important for you?
   * How do you find the file you need for a specific project?
 * Are there any serious errors in my current idea?
+
+There lots of bugs and missing functionality I know about, but feel free to open GitHub issues with bug reports or feature requests. Keeping track of those won't hurt.
