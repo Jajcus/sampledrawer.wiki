@@ -67,7 +67,7 @@ At this moment I would like to know if what I do makes sense, if I should contin
 My main question for you are:
 * Do you think you need such a tool?
 * If you are already working with many small audio files:
-** What is your current workflow?
-** What kind of meta-data is important for you?
-** How do you find the file you need for a specific project?
+  * What is your current workflow?
+  * What kind of meta-data is important for you?
+  * How do you find the file you need for a specific project?
 * Are there any serious errors in my current idea?
