@@ -90,7 +90,7 @@ Some special queries are also possible:
 * '`+tag`': Requires given tag on the items (all the tags listed wit '+' are required)
 * '`?tag`': Includes given tag in the list (items matching any of the tags will be selected)
 * '`-tag`': Excludes given tag
-* 'key=value': Exact match for given metadata value
+* '`key=value`': Exact match for given metadata value
 
 Sample Drawer can be used to browse just a specific part of the file system with the `--root` option:
 ```
