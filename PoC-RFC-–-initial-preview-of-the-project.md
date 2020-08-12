@@ -14,6 +14,8 @@ Sample Drawer allows you to browse and play audio files directly from the filesy
 
 There could be ways to batch processing of the samples for future use – like converting file formats, normalization, etc. Some metadata could be extracted/computed from the actual audio.
 
+
+
 The main window is split into six parts:
 * Media player – for playback of the currently selected item
 * File browser – for browsing local files
