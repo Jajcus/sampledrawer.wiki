@@ -1,6 +1,6 @@
-# Sample Drawer – Proof of Concept and Request for Comments
+# Proof of Concept / Request for Comments
 
-## Why?
+## Why am I doing this?
 
 Whenever I tried to play with audio samples, or even IR response files I had a feeling I am getting lost. Even with just a few .wav files – how to name them? Where to keep them? How do I find the one I want to use?
 
