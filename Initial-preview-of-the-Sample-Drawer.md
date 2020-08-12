@@ -35,8 +35,8 @@ Currently this has been designed for and tested only on Ubuntu 20.04 based syste
 Install the dependencies:
 
 ```
-apt update
-apt install git pyside2-tools python3-pyside2.qtcore python3-pyside2.qtgui \
+sudo apt update
+sudo apt install git pyside2-tools python3-pyside2.qtcore python3-pyside2.qtgui \
             python3-pyside2.qtmultimedia python3-pyside2.qtuitools python3-pyside2.qtwidgets \
             python3-appdirs python3-cffi python3-soundfile make qtbase5-dev-tools
 ```
